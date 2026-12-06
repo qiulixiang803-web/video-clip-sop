@@ -5,7 +5,7 @@
 
 **原作：** [呆胶布](https://daijiaobu.com/)  
 **原作 GitHub：** [CrazyGoudanli](https://github.com/CrazyGoudanli)  
-**本副本维护：** 邱李香 · https://github.com/qiulixiang803-web  
+**本副本维护：** qiulixiang · https://github.com/qiulixiang803-web  
 **原作者网站：** https://daijiaobu.com/
 
 本仓库是**公开分享模板**：有完整流程、质量标准和工具说明，**没有**任何人的业务数据库、平台账号、本机绝对路径或运行日志。克隆下来后，按下面步骤配置即可自己跑。
