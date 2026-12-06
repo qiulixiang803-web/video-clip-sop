@@ -45,7 +45,7 @@
 把整个仓库打开后，对 AI 说：
 
 ```text
-请把 https://github.com/CrazyGoudanli/video-clip-sop 克隆到我的电脑（没有 git 就先帮我装），
+请把 https://github.com/qiulixiang803-web/video-clip-sop 克隆到我的电脑（没有 git 就先帮我装），
 进入项目后完整阅读 AGENTS.md，按其中「第一次启动」部署：
 按「启动问卷.md」一次问我一两题生成 配置.json，
 运行 python3 3-工具/check_env.py --fix，缺的工具你能装就直接装，需要我操作的用大白话告诉我并等我，
