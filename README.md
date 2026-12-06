@@ -3,9 +3,10 @@
 > 长录像 → 竖屏短视频 → 定时发布 → 用数据改标准  
 > 一套给人和 AI 一起用的本地工作流模板。
 
-**作者：** [呆胶布](https://daijiaobu.com/)  
-**GitHub：** [CrazyGoudanli](https://github.com/CrazyGoudanli)  
-**网站：** https://daijiaobu.com/
+**原作：** [呆胶布](https://daijiaobu.com/)  
+**原作 GitHub：** [CrazyGoudanli](https://github.com/CrazyGoudanli)  
+**本副本维护：** 邱李香 · https://github.com/qiulixiang803-web  
+**原作者网站：** https://daijiaobu.com/
 
 本仓库是**公开分享模板**：有完整流程、质量标准和工具说明，**没有**任何人的业务数据库、平台账号、本机绝对路径或运行日志。克隆下来后，按下面步骤配置即可自己跑。
 
@@ -281,4 +282,4 @@ zsh 3-工具/脚本/safe_upgrade.sh
 
 本项目以 [MIT 协议](./LICENSE) 开源：可以免费使用、修改、商用和再分发，保留原作者署名与协议文本即可。请自行遵守各内容平台规则与当地法律；不要用它绕过平台风控或未授权抓取。选题与文案语气请按自己的账号定位改 `2-标准/`。
 
-有问题可以开 Issue，或通过 [daijiaobu.com](https://daijiaobu.com/) 找到呆胶布。
+本副本的问题可以开 Issue；原项目的问题请通过 [daijiaobu.com](https://daijiaobu.com/) 找到原作者呆胶布。
